@@ -68,6 +68,7 @@ mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"
 ```bash
 "C:\Путь\к\папке\BookingSystem.exe"
 ```
+> Важно: Перед запуском убедитесь, что сервис MySQL Server запущен в вашей системе.
 
 ## Возможности
 
