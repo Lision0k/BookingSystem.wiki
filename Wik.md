@@ -42,29 +42,29 @@
 ## Быстрая установка и запуск
 
 Вы можете запустить приложение за несколько минут, используя готовые файлы:
-1. Установите необходимое ПО:
+**1. Установите необходимое ПО:**
 * Установите .NET Framework 4.8 по [этой ссылке](https://dotnet.microsoft.com/download/dotnet-framework/net48)
 * Установите MySQL Server 8.0 по [этой ссылке](https://dev.mysql.com/downloads/mysql/)
 * Во время установки запомните пароль пользователя root
 * Выберите стандартные настройки
 * Установите .NET Desktop Runtime, если требуется
 
-2. Настройка базы данных:
+**2. Настройка базы данных:**
 * Скачайте готовый скрипт базы данных [Script_BookingSystem.sql](https://github.com/Lision0k/BookingSystem/blob/main/DataBase/Script_BookingSystem.sql)
 * Откройте командную строку MySQL (или обычную командную строку Windows)
 * Выполните команду для импорта данных, указав правильный путь к скачанному файлу:
-`bash`
-`mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"`
+`bash
+mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"`
 * Вас попросят ввести пароль пользователя root MySQL
 * После успешного выполнения вы увидите сообщение об импорте данных 
 
-3. Запустите приложение:
+**3. Запустите приложение:**
 * Скачайте готовый исполняемый файл [BookingSystem.exe](https://github.com/Lision0k/BookingSystem/blob/main/BookingSystem.exe)
-* Запустите приложение одним из способов:
-Двойным кликом по BookingSystem.exe
+* Запустите приложение одним из способов: 
+Двойным кликом по BookingSystem.exe / 
 Через командную строку:
-`bash`
-`"C:\Путь\к\папке\BookingSystem.exe"`
+`bash
+"C:\Путь\к\папке\BookingSystem.exe"`
 
 ## Возможности
 
