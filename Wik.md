@@ -19,9 +19,9 @@
 ## Содержание
 [Технологии](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
-[Быстрая установка и запуск](urlhttps://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
+[Быстрая установка и запуск](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
-[Возможности](urlhttps://github.com/Lision0k/BookingSystem/wiki/Wik##Технологии)
+[Возможности](url https://github.com/Lision0k/BookingSystem/wiki/Wik##Технологии)
 
 [Использование](url:https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
