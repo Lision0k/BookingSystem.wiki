@@ -17,19 +17,19 @@
 * Локальное хранение — все данные хранятся на вашем сервере или компьютере
 
 ## Содержание
-[Технологии](url)
+[Технологии](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
-[text](url)Быстрая установка и запуск
+[Быстрая установка и запуск](urlhttps://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
-[text](url)Возможности
+[Возможности](urlhttps://github.com/Lision0k/BookingSystem/wiki/Wik##Технологии)
 
-[text](url)Использование
+[Использование](url:https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
-[text](url)Структура проекта
+[Структура проекта](url)
 
-[text](url)Разработка и тестирование
+[Разработка и тестирование](url)
 
-[text](url)Контакты
+[Контакты](url)
 
 ## Технологии
 
@@ -48,7 +48,7 @@ IDE: Visual Studio 2022 Community Edition
 ## Быстрая установка и запуск
 Установка необходимого ПО:
 Установите .NET Framework 4.8, если не установлен
-Установите MySQL Server 8.0:
+Установите MySQL Server 8.0 [по ссылке](url)https://dev.mysql.com/downloads/installer/
 Во время установки запомните пароль пользователя root
 Выберите стандартные настройки
 Установите .NET Desktop Runtime, если требуется
