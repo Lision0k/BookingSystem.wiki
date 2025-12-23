@@ -55,7 +55,8 @@
 * Откройте командную строку MySQL (или обычную командную строку Windows)
 * Выполните команду для импорта данных, указав правильный путь к скачанному файлу:
 
-`mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"`
+```bash
+mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"```
 
 * Вас попросят ввести пароль пользователя root MySQL
 * После успешного выполнения вы увидите сообщение об импорте данных 
@@ -66,7 +67,7 @@
 Двойным кликом по BookingSystem.exe / 
 Через командную строку:
 
-`"C:\Путь\к\папке\BookingSystem.exe"`
+```bash "C:\Путь\к\папке\BookingSystem.exe"```
 
 [deepseek_bash_20251223_a5f071.sh](https://github.com/user-attachments/files/24312875/deepseek_bash_20251223_a5f071.sh)
 
