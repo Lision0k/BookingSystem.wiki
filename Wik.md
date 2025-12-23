@@ -17,7 +17,7 @@
 * Локальное хранение — все данные хранятся на вашем сервере или компьютере
 
 ## Содержание
-[Технологии](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
+[Технологии](https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
 [Быстрая установка и запуск](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
 
