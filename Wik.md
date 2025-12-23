@@ -17,19 +17,13 @@
 * Локальное хранение — все данные хранятся на вашем сервере или компьютере
 
 ## Содержание
-[Технологии](https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
-
-[Быстрая установка и запуск](url https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
-
-[Возможности](url https://github.com/Lision0k/BookingSystem/wiki/Wik##Технологии)
-
-[Использование](url:https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
-
-[Структура проекта](url)
-
-[Разработка и тестирование](url)
-
-[Контакты](url)
+* [Технологии](https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
+* [Быстрая установка и запуск](https://github.com/Lision0k/BookingSystem/wiki/Wik#Быстрая установка и запуск)
+* [Возможности](https://github.com/Lision0k/BookingSystem/wiki/Wik#Возможности)
+* [Использование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Использование)
+* [Структура проекта](https://github.com/Lision0k/BookingSystem/wiki/Wik#Структура проекта)
+* [Разработка и тестирование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Разработка и тестирование)
+* [Контакты](https://github.com/Lision0k/BookingSystem/wiki/Wik#Контакты)
 
 ## Технологии
 
