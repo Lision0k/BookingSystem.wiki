@@ -58,6 +58,8 @@
 `bash
 mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"`
 
+java -jar "C:\Путь\к\папке\AccountingApp.jar"
+
 * Вас попросят ввести пароль пользователя root MySQL
 * После успешного выполнения вы увидите сообщение об импорте данных 
 
