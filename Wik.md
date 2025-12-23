@@ -64,14 +64,10 @@ mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"
 
 **3. Запустите приложение:**
 * Скачайте готовый исполняемый файл [BookingSystem.exe](https://github.com/Lision0k/BookingSystem/blob/main/BookingSystem.exe)
-* Запустите приложение одним из способов: 
-Двойным кликом по BookingSystem.exe / 
-Через командную строку:
-
-```bash "C:\Путь\к\папке\BookingSystem.exe"```
-
-[deepseek_bash_20251223_a5f071.sh](https://github.com/user-attachments/files/24312875/deepseek_bash_20251223_a5f071.sh)
-
+* Запустите приложение одним из способов: Двойным кликом по BookingSystem.exe / Через командную строку:
+```bash
+"C:\Путь\к\папке\BookingSystem.exe"
+```
 
 ## Возможности
 
