@@ -18,11 +18,11 @@
 
 ## Содержание
 * [Технологии](https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
-* [Быстрая установка и запуск](https://github.com/Lision0k/BookingSystem/wiki/Wik#Быстрая установка и запуск)
+* [Быстрая установка и запуск](https://github.com/Lision0k/BookingSystem/wiki/Wik#Быстрая-установка-и-запуск)
 * [Возможности](https://github.com/Lision0k/BookingSystem/wiki/Wik#Возможности)
 * [Использование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Использование)
-* [Структура проекта](https://github.com/Lision0k/BookingSystem/wiki/Wik#Структура проекта)
-* [Разработка и тестирование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Разработка и тестирование)
+* [Структура проекта](https://github.com/Lision0k/BookingSystem/wiki/Wik#Структура-проекта)
+* [Разработка и тестирование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Разработка-и-тестирование)
 * [Контакты](https://github.com/Lision0k/BookingSystem/wiki/Wik#Контакты)
 
 ## Технологии
