@@ -17,29 +17,49 @@
 * Локальное хранение — все данные хранятся на вашем сервере или компьютере
 
 ## Содержание
-* [Технологии](https://github.com/Lision0k/BookingSystem/wiki/Wik#Технологии)
-* [Быстрая установка и запуск](https://github.com/Lision0k/BookingSystem/wiki/Wik#Быстрая-установка-и-запуск)
-* [Возможности](https://github.com/Lision0k/BookingSystem/wiki/Wik#Возможности)
-* [Использование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Использование)
-* [Структура проекта](https://github.com/Lision0k/BookingSystem/wiki/Wik#Структура-проекта)
-* [Разработка и тестирование](https://github.com/Lision0k/BookingSystem/wiki/Wik#Разработка-и-тестирование)
-* [Контакты](https://github.com/Lision0k/BookingSystem/wiki/Wik#Контакты)
+* [Технологии](README.md#Технологии)
+* [Быстрая установка и запуск](README.md#Быстрая-установка-и-запуск)
+* [Возможности](README.md#Возможности)
+* [Использование](README.md#Использование)
+* [Структура проекта](README.md#Структура-проекта)
+* [Разработка и тестирование](README.md#Разработка-и-тестирование)
+* [Контакты](README.md#Контакты)
 
 ## Технологии
 
 ### Для работы приложения требуется:
-.NET Framework 4.8 или выше: Скачать с официального сайта
-MySQL 8.0 или выше: Скачать установщик
-Windows 10/11: Операционная система
+* .NET Framework 4.8 или выше
+* MySQL 8.0 или выше
+* Windows 10/11: Операционная система
 
 ### Архитектура проекта:
-Платформа: .NET Framework 4.8, Windows Forms
-Язык программирования: C# 7.0+
-База данных: MySQL 8.0
-Драйвер БД: MySql.Data 8.0
-IDE: Visual Studio 2022 Community Edition
+* Платформа: .NET Framework 4.8, Windows Forms
+* Язык программирования: C# 7.0+
+* База данных: MySQL 8.0
+* Драйвер БД: MySql.Data 8.0
+* IDE: Visual Studio 2022 Community Edition
 
 ## Быстрая установка и запуск
+
+https://github.com/Lision0k/BookingSystem/blob/main/DataBase/Script_BookingSystem.sql
+
+Вы можете запустить приложение за несколько минут, используя готовые файлы:
+1. Установите необходимое ПО:
+* Установите .NET Framework 4.8 по [этой ссылке](https://dotnet.microsoft.com/download/dotnet-framework/net48)
+* Установите MySQL Server 8.0 по [этой ссылке](https://dev.mysql.com/downloads/mysql/)
+* Во время установки запишите заданный вами пароль для пользователя root
+
+2. Настройте базу данных:
+Скачайте готовый дамп базы данных [database_setup.sql]()
+Откройте командную строку MySQL (или обычную командную строку Windows)
+
+Выполните команду для импорта данных, указав правильный путь к скачанному файлу:
+> bash
+> mysql -u root -p < "C:\Путь\к\папке\database_setup.sql"
+Вас попросят ввести пароль пользователя root MySQL
+После успешного выполнения вы увидите сообщение об успешном импорте
+
+
 Установка необходимого ПО:
 Установите .NET Framework 4.8, если не установлен
 Установите MySQL Server 8.0 [по ссылке](url)https://dev.mysql.com/downloads/installer/
