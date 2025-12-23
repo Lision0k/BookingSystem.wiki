@@ -122,5 +122,5 @@ mysql -u root -p < "C:\Путь\к\папке\Script_BookingSystem.sql"
 
 ## Контакты
 По вопросам, связанным с работой приложения, предложениям или сообщениям об ошибках, вы можете связаться:
-* Электронная почта: [Ya.lizi.pav@gmail.com]
-* Репозиторий проекта: [(https://github.com/Lision0k/BookingSystem)]
+* Электронная почта: Ya.lizi.pav@gmail.com
+* Репозиторий проекта: [https://github.com/Lision0k/BookingSystem](https://github.com/Lision0k/BookingSystem)
